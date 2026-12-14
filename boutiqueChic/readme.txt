@@ -39,9 +39,7 @@ STRUCTURE DU PROJET :
   │   ├── auth.js                 → Authentification + RegEx validation
   │   └── commande.js             → Gestion du panier
   └── images/                     → (dossier pour vos images)
-
-MEMBRES DU GROUPE :
-  - Dihia Bendou
+BY:
   -Amina Tadjadit  
 (L2 Informatique – UMMTO)
 
